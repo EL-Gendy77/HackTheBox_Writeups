@@ -64,7 +64,7 @@ and it means that flag is moved out of the filesystem root `/flag.txt` , not lef
 
 	In the `/createSongCards` endpoint we found and XML code that can lead to XXE vulnerability because :
 		1. user input is placed directly inside a DTD (`<!ENTITY songName "${song.songName}">`) without escaping or validation.
-		2. `replaceEntities: true` is what leads to an XXE  because it tells `libxmljs` to resolve entities (including external SYSTEM entities) that read files from disk. In default it is been false but here the writer wants us to ecploit it.
+		2. `replaceEntities: true` is what leads to an XXE  because it tells `libxmljs` to resolve entities (including external SYSTEM entities) that read files from disk. By default it is been false but here the writer wants us to ecploit it.
 ```js
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
                     <!DOCTYPE songCard [
@@ -109,7 +109,7 @@ const sanitizeInput = (input) => {
 };
 ```
 
-we found out that he sanitized the important keywords in XML like `<!`, `ENTITY`, `SYSTEM`,`DOCTYPE` and the `/i` in the end of all words means that makes the check case-insensitive so we can't bypass it by changing the letter case, so we should look for another way to inject our payload.
+we found out that he sanitized the important keywords in XML like `<!`, `ENTITY`, `SYSTEM`,`DOCTYPE` and the `/i` in the end of all words means the check case-insensitive so we can't bypass it by changing the letter case, so we should look for another way to inject our payload.
 
 5. we found a trick in the code we can use:
 ```js
@@ -133,12 +133,12 @@ for (var i = 0; i < songs.length; i++) {
 }
 ```
 
-The code sanitized the input well but when if artist is equal to `drizzy` or `drake` he use `splice(i,1)` to remove it from the array and all elements shift left by one position in the array , but the trick is in `continue` because `i` is incremented by one whatever happens so the element after `drake` or `drizzy` not being sanitized because it shifted left by one position in the array and the index of it is being skipped.
+The code sanitized the input well but when if artist name contains `drizzy` or `drake` it uses `splice(i,1)` to remove it from the array and all elements shift left by one position in the array , but the trick is in `continue` because `i` is incremented by one whatever happens so the element after `drake` or `drizzy` is not sanitized because it shifted left by one position in the array and the index of it is being skipped.
 
 ---
 ## Exploit the vulnerability:
 
-So the first song artist should be `drake` or  `drizzy` and inject out payload in the second song field as we know it will be skipped from sanitization , and the payload is : 
+So the first song artist should be `drake` or  `drizzy` and inject our payload in the second song field as we know it will be skipped from sanitization , and the payload is : 
 ```
 &xxe;"> <!ENTITY xxe SYSTEM "file:///flag.txt
 ```
@@ -155,7 +155,7 @@ And we got the flag:
 ```
 - We should make sure that there isn't logic bug in the code.
 - We must be carefull using splice() function.
-- User input shouldn't directly in DTD.
+- User input shouldn't be placed directly in DTD.
 - replaceEntities shouldn't equal true because it is very dangerous as we said.
 - Source Code Review is very exciting and require knowledge with a lot of things.
 ```
