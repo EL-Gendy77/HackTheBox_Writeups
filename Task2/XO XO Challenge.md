@@ -1,9 +1,9 @@
 ## Exploring the challenge : 
-![[Task2/1.png]]
+![](<Task2/1.png>)
 
-first thing I registered with test email and I explored the dashboard and I found out I can create songs like that : ![[Task2/2.png]]
+first thing I registered with test email and I explored the dashboard and I found out I can create songs like that : ![](<Task2/2.png>)
 
-first thing that came to my mind to try XSS payload but the basic payload fails so I changed the way : ![[Task2/3.png]]
+first thing that came to my mind to try XSS payload but the basic payload fails so I changed the way : ![](<Task2/3.png>)
 
 ---
 ## Source Code Review
@@ -146,7 +146,7 @@ so the DTD becomes:
 ```
 
 And we got the flag: 
-![[Task2/4.png]]
+![](<Task2/4.png>)
 
 ---
 ## What I learned ? 
