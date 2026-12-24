@@ -11,12 +11,17 @@
             "id": "c52bfa7379f45329",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Task1/7.png"
+                "file": "Task2/XO XO Challenge.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-image",
-              "title": "7"
+              "icon": "lucide-file",
+              "title": "XO XO Challenge"
             }
           }
         ]
@@ -188,9 +193,10 @@
   },
   "active": "c52bfa7379f45329",
   "lastOpenFiles": [
+    "Task1/Flag Command Challenge.md",
+    "Task1/7.png",
     "Task2/XO XO Challenge.md",
     "Task2/1.png",
-    "Task1/Flag Command Challenge.md",
     "Task1/1.png",
     "Task1/2.png",
     "Task1/Unconfirmed 294529.crdownload",
@@ -202,7 +208,6 @@
     "Screenshot from 2026-12-24 23-05-56.png",
     "Screenshot from 2026-12-24 23-05-24.png",
     "Screenshot from 2026-12-24 23-04-38.png",
-    "Task1/7.png",
     "Task1",
     "Task 1/Flag Command Challenge.md",
     "Task 1",

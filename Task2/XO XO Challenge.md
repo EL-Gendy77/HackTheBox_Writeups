@@ -30,7 +30,7 @@ Now let's read `Configuration files`:
 export JWT_SECRET=$(openssl rand -hex 32)
 exec "$@"
 ```
-and it means that JWT secret is randomly regenerated every boot `openssl rand -hex 32` , so we exclude JWT attack.
+and it means that JWT secret is randomly regenerated every boot `openssl rand -hex 32` , so we exclude JWT crack.
 
 2. I read Dockerfile :
 ```Dockerfile
@@ -58,7 +58,7 @@ EXPOSE $PORT
 ENTRYPOINT ["/entrypoint.sh"]
 CMD ["npm", "start"]
 ```
-and it means that flag is moved out of the filesystem root `/flag.txt` , not left in the app dir and that ensures we can't get the flag.txt file exploiting any Path traversal vulnerability or misconfiguration.
+and it means that flag is moved out of the filesystem root `/flag.txt` , not left in the app dir and that ensures we can't get the flag.txt file exploiting any Static file server misconfiguration.
 
 3. we keep reviewing the code in `index.js` file (the application logic): 
 
@@ -109,7 +109,7 @@ const sanitizeInput = (input) => {
 };
 ```
 
-we found out that he sanitized the important keywords in XML like `<!`, `ENTITY`, `SYSTEM`,`DOCTYPE` and the `/i` in the end of all words means that we can't exploit it using case-senstivity , so we should look for another way to inject our payload.
+we found out that he sanitized the important keywords in XML like `<!`, `ENTITY`, `SYSTEM`,`DOCTYPE` and the `/i` in the end of all words means that makes the check case-insensitive so we can't bypass it by changing the letter case, so we should look for another way to inject our payload.
 
 5. we found a trick in the code we can use:
 ```js
@@ -133,7 +133,7 @@ for (var i = 0; i < songs.length; i++) {
 }
 ```
 
-The code sanitized the output well but when if artist is equal to `drizzy` or `drake` he use `splice(i,1)` to remove it from the array and all elements shift left by one position in the array , but the trick is in `continue` because `i` is incremented by one whatever happens so the element after `drake` or `drizzy` not being sanitized because it shifted left by one position in the array and the index of it is being skipped.
+The code sanitized the input well but when if artist is equal to `drizzy` or `drake` he use `splice(i,1)` to remove it from the array and all elements shift left by one position in the array , but the trick is in `continue` because `i` is incremented by one whatever happens so the element after `drake` or `drizzy` not being sanitized because it shifted left by one position in the array and the index of it is being skipped.
 
 ---
 ## Exploit the vulnerability:
@@ -157,7 +157,7 @@ And we got the flag:
 - We must be carefull using splice() function.
 - User input shouldn't directly in DTD.
 - replaceEntities shouldn't equal true because it is very dangerous as we said.
-- Source Code Review is very exciting abd require knowledge with a lot of things.
+- Source Code Review is very exciting and require knowledge with a lot of things.
 ```
 
 
