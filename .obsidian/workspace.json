@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "50e6efee461bee57",
+    "type": "split",
+    "children": [
+      {
+        "id": "6513664f4e13c0f2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c52bfa7379f45329",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Task2/XO XO Challenge.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "XO XO Challenge"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ac619301b0dd987c",
+    "type": "split",
+    "children": [
+      {
+        "id": "d09dbd881ef34134",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4515ac69d163b983",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c2cf095cd194ec73",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d55c79a5e29569f4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1d5874a89ad7288d",
+    "type": "split",
+    "children": [
+      {
+        "id": "ba315aeb11e175cf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0da96e942d4b26aa",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Task1/Flag Command Challenge.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "dedb0b7e2d793c90",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Task1/Flag Command Challenge.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "5584a546cd572689",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "dc3bff2e9bd1957d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "046306ccb0108de8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Task1/Flag Command Challenge.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c52bfa7379f45329",
+  "lastOpenFiles": [
+    "XO XO Challenge.pdf",
+    "Task2/XO XO Challenge.md",
+    "Task2/4.png",
+    "Task2/3.png",
+    "Task2/2.png",
+    "Task2/1.png",
+    "Task1/Flag Command Challenge.md",
+    "Screenshot from 2026-12-24 23-05-56.png",
+    "Screenshot from 2026-12-24 23-05-24.png",
+    "Screenshot from 2026-12-24 23-04-38.png",
+    "Task1/7.png",
+    "Task1/6.png",
+    "Task1/5.png",
+    "Task1",
+    "Task 1/Flag Command Challenge.md",
+    "Task 1",
+    "Flag Command Challenge.md",
+    "flag command/Flag Command Challenge.md",
+    "flag command"
+  ]
+}
