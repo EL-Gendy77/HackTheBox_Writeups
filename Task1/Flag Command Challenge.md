@@ -1,10 +1,10 @@
-1. The description of the challenge is shown below: ![](<Task1/1.png>)
+1. The description of the challenge is shown below: 
+![](<1.png>)
+2. First we open the challenge and we found this :![](<2.png>)
 
-2. First we open the challenge and we found this :![](<Task1/2.png>)
+3. So we started  and we tried all options and found nothing: ![](<3.png>)
 
-3. So we started  and we tried all options and found nothing: ![](<Task1/3.png>)
-
-4. So we try to use burp and see the requests when we refresh the page and found this request to the API and found `/api/options` endpoint: ![](<Task1/4.png>)
+4. So we try to use burp and see the requests when we refresh the page and found this request to the API and found `/api/options` endpoint: ![](<4.png>)
 
 5. we send the request to the repeater :![](<5.png>)
 
